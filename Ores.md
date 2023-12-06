@@ -28,6 +28,17 @@ Between Y:-40 - 75
 Group Average: 2
 ***
 # Dense Ores
+## Dense Andesite
+![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/fa87eb48-7d9d-4860-bcf0-4dc9cb7e05bd)
+***
+False Overworld, Underground, Caverns, Deep Caverns
+***
+Between Y:-62-120
+***
+Group Average: 13
+***
+Drops Andesite, Granite, and Diorite
+***
 ## Dense Coal
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/04c88446-eaf7-4c99-9182-295b48951fab)
 ***
@@ -99,6 +110,28 @@ Underground, Caverns, Deep Caverns
 Between Y:0-64
 ***
 Group Average: 10
+***
+# DiamondGlass Ores:
+## DiamondGravel
+![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/1da4dcc5-c0b4-4876-92e7-db56715a1a28)
+***
+Overworld, False Overworld, Underground, Caverns, Deep Caverns, Strange Forests, Nether
+***
+Between Y:32-96
+***
+Group Average: 20
+***
+Used to make DiamondGlass if [Diamond Glass](https://www.curseforge.com/minecraft/mc-mods/diamond-glass) is installed
+***
+![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/45a19042-1aca-4496-8fc6-bb516edb5571)
+***
+False Overworld, Strange Forests
+***
+Between Y:32-74
+***
+Group Average: 16
+***
+Used to make DiamondGlass if [Diamond Glass](https://www.curseforge.com/minecraft/mc-mods/diamond-glass) is installed
 ***
 
 
