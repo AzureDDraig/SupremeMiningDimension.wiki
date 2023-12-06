@@ -143,7 +143,7 @@ Between Y:53-173
 ***
 Group Average: 7
 ***
-# Nickel################################################################################################################################################
+# Nickel
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/d0bc830d-dc0a-49a8-a503-eb3675ccd24b)
 ***
 False Overworld, Underground, Caverns, Deep Caverns
