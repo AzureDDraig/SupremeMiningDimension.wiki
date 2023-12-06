@@ -50,4 +50,17 @@ A Cavern that houses a strange foe that has recently been creeping into the over
 ***
 A location warm enough that the piglins are willing to build a bastion.
 ***
+# Ancient Forest
+***
+![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/ae5f52bf-18d3-4ee4-9d42-075f5c83d2ef)
+![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/12059821-8208-4312-aed8-7ff475a76538)
+***
+Covered in an ancient moss that burns well, the trees have become massive and sprouted new flora from their overworld counterparts.
+***
+# Mushroom Forest
+***
+
+***
+
+***
 
