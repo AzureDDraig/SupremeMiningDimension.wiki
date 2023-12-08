@@ -1,7 +1,6 @@
 # Ore Table
 | Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | ------------- | -------------|--|--|--|--|
-# Aluminum 
 | Aluminum  | Y:17-117 | 7 | False Overworld, Underground, Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/5788365f-97cf-41f7-b72f-ed8b2f59ce49)|  |
 | Antimony  | Y:15-129 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/13012213-01e3-49a4-b453-1e31a1ca23e6) | Sparkles |
 | Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
