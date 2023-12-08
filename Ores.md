@@ -3,36 +3,9 @@
 | ------------- | -------------|--|--|--|--|
 | Aluminum  | Y:17-117 | 7 | False Overworld, Underground, Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/5788365f-97cf-41f7-b72f-ed8b2f59ce49)|  |
 | Antimony  | Y:15-129 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/13012213-01e3-49a4-b453-1e31a1ca23e6) | Sparkles |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
+| Cobalt | Y:**-**40-75 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/352c21e0-9676-4d0c-8b1f-20ab2cbf3823) |  |
 | Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
 
-# Antimony
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/13012213-01e3-49a4-b453-1e31a1ca23e6)
-***
-Caverns, Deep Caverns, Strange Forests
-***
-Between Y:15-129 
-***
-Group Average: 2
-***
-Lets off sparkles
-***
-# Cobalt
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/352c21e0-9676-4d0c-8b1f-20ab2cbf3823)
-***
-Caverns, Deep Caverns, Strange Forests
-***
-Between Y:**-**40 - 75
-***
-Group Average: 2
-***
 # Dense Ores
 ## Dense Andesite
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/fa87eb48-7d9d-4860-bcf0-4dc9cb7e05bd)
