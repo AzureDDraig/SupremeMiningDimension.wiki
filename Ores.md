@@ -39,27 +39,12 @@
 ## Dense Emerald
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
-| -------------|--|--|--|--|
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/461f696a-ee1b-4de4-b406-22e9d70b09a1)
-***
-Caverns, Deep Caverns
-***
-Between Y:0-96
-***
-Group Average: 4
-***
+| Y:0-96|4|Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/461f696a-ee1b-4de4-b406-22e9d70b09a1)|--|
 ## Dense Gold
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
-| -------------|--|--|--|--|
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/f7294e2a-9221-4a76-b3ec-2d415ef4071d)
-***
-Underground, Caverns, Deep Caverns
-***
-Between Y:0-128
-***
-Group Average: 7
-***
+| Y:0-128|7|Underground, Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/f7294e2a-9221-4a76-b3ec-2d415ef4071d)|--|
+
 ## Dense Iron
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
