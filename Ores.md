@@ -6,27 +6,14 @@
 | Cobalt | Y:-40-75 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/352c21e0-9676-4d0c-8b1f-20ab2cbf3823) |  |
 | Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
 
-# Dense Ores
-## Dense Andesite
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/fa87eb48-7d9d-4860-bcf0-4dc9cb7e05bd)
-***
-False Overworld, Underground, Caverns, Deep Caverns
-***
-Between Y:**-**62-120
-***
-Group Average: 13
-***
-Drops Andesite, Granite, and Diorite
-***
-## Dense Coal
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/04c88446-eaf7-4c99-9182-295b48951fab)
-***
-Underground, Caverns
-***
-Between Y:13-113
-***
-Group Average: 9
-***
+# Dense Ore Table
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+| ------------- | -------------|--|--|--|--|
+| Dense Andesite | Y:-62-120 | 13 | False Overworld, Underground, Caverns, Deep Caverns |![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/fa87eb48-7d9d-4860-bcf0-4dc9cb7e05bd) | Drops Andesite, Granite, and Diorite |
+| Dense Coal | Y:13-113 | 9 | Underground, Caverns | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/04c88446-eaf7-4c99-9182-295b48951fab) |  |
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+
 ## Dense Copper
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/8fb2f7b2-565b-43de-88b1-7a954a41c660)
 ***
@@ -178,6 +165,10 @@ Group Average: 16
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/665ee7c8-553a-4f73-aab4-bbbbe455d699)
 ***
 **Not _yet_ implemented**
+
+Underground, Caverns, Deep Caverns, Strange Forests
+Between Y:0-151
+Group Average: 4
 ***
 # Tin
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/a8d8849a-8ee3-46dc-93bb-d9ddd4a08940)
