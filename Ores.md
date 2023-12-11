@@ -63,39 +63,18 @@ Group Average: 7
 ## Dense Iron
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
-| -------------|--|--|--|--|
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/c2821575-533a-4c1e-8a6a-ee90e6f9a27a)
-***
-Caverns, Deep Caverns
-***
-Between Y:0-116
-***
-Group Average: 8
-***
+| Y:0-116 |8|Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/c2821575-533a-4c1e-8a6a-ee90e6f9a27a)|--|
+
 ## Dense Lapis
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
-| -------------|--|--|--|--|
-![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/545073a3-8f7f-45af-8560-a24be77968fd)
-***
-Underground, Caverns, Deep Caverns
-***
-Between Y:0-106
-***
-Group Average: 14
-***
+| Y:0-106 |14|Underground, Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/545073a3-8f7f-45af-8560-a24be77968fd)|--|
+
 ## Dense Redstone
 | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | -------------|--|--|--|--|
-| Y:0-64 |10|Underground, Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/7dbc10ca-07aa-40ef-9742-08ad38c24c2c)
-|--|
-***
+| Y:0-64 |10|Underground, Caverns, Deep Caverns|![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/7dbc10ca-07aa-40ef-9742-08ad38c24c2c)|--|
 
-***
-Between 
-***
-Group Average: 10
-***
 # DiamondGlass Ores:
 ## Diamond Gravel
 ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/1da4dcc5-c0b4-4876-92e7-db56715a1a28)
