@@ -1,15 +1,29 @@
-# Ore Table
+# Aluminum
+
 | Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | ------------- | -------------|--|--|--|--|
 | Aluminum  | Y:17-117 | 7 | False Overworld, Underground, Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/5788365f-97cf-41f7-b72f-ed8b2f59ce49)|  |
-| Antimony  | Y:15-129 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/13012213-01e3-49a4-b453-1e31a1ca23e6) | Sparkles |
-| Cobalt | Y:-40-75 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/352c21e0-9676-4d0c-8b1f-20ab2cbf3823) |  |
-| Ore  | Spawn Height | Group Average | Spawn Dimensions | Image | Special Notes |
 
-# Dense Ore Table
+# Antimony
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+| ------------- | -------------|--|--|--|--|
+| Antimony  | Y:15-129 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/13012213-01e3-49a4-b453-1e31a1ca23e6) | Sparkles |
+
+# Cobalt
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+| ------------- | -------------|--|--|--|--|
+| Cobalt | Y:-40-75 | 2 | Caverns, Deep Caverns, Strange Forests | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/352c21e0-9676-4d0c-8b1f-20ab2cbf3823) |  |
+
+# Dense Ores
+## Dense Andesite
 | Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | ------------- | -------------|--|--|--|--|
 | Dense Andesite | Y:-62-120 | 13 | False Overworld, Underground, Caverns, Deep Caverns |![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/fa87eb48-7d9d-4860-bcf0-4dc9cb7e05bd) | Drops Andesite, Granite, and Diorite |
+
+# Dense Coal
+
+| Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
+| ------------- | -------------|--|--|--|--|
 | Dense Coal | Y:13-113 | 9 | Underground, Caverns | ![image](https://github.com/AzureDDraig/SupremeMiningDimension/assets/107419858/04c88446-eaf7-4c99-9182-295b48951fab) |  |
 | Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
 | Ore  | Spawn Height | Group Average | Spawn Dimension | Image | Special Notes |
